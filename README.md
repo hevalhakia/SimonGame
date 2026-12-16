@@ -2,7 +2,6 @@
 
 A classic Simon memory game implemented for Android. Challenge your memory by following and repeating increasingly complex sequences of colors and sounds.
 
-![Simon Game Preview](https://via.placeholder.com/400x200/121212/B8BDA9?text=Simon+Game)
 
 ## 🚀 Features
 
@@ -32,7 +31,7 @@ A classic Simon memory game implemented for Android. Challenge your memory by fo
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/SimonGame.git
+   git clone https://github.com/hevalhakia/SimonGame.git
    ```
 
 2. Open the project in **Android Studio**.
